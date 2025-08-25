@@ -10,8 +10,9 @@ import java.util.stream.Stream;
 
 import static java.util.Objects.isNull;
 import static java.util.Objects.nonNull;
+import static util.BoardTemplate.BOARD_TEMPLATE;
 
-public class Main {
+public class Main_test {
 
      private final static Scanner scanner = new Scanner(System.in);
 
